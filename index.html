@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="pt-MZ" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belisses Eventos | Assessoria, Decoração e Eventos Exclusivos em Maputo</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0D130E',
+                            card: '#141E16',
+                            border: '#233226',
+                            sage: '#87A987',
+                            sageLight: '#A3C1A3',
+                            gold: '#D4AF37',
+                            goldHover: '#B59228',
+                            textMuted: '#9DAE9E'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glow-sage {
+            box-shadow: 0 0 25px -5px rgba(135, 169, 135, 0.25);
+        }
+        .glow-gold {
+            box-shadow: 0 0 25px -5px rgba(212, 175, 55, 0.3);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #FFFFFF 0%, #87A987 50%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-grid {
+            background-image: radial-gradient(rgba(135, 169, 135, 0.08) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-sage selection:text-brand-dark min-h-screen flex flex-col justify-between">
+
+
+    <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-brand-border/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 rounded-full border border-brand-sage/40 bg-gradient-to-br from-brand-card to-brand-dark flex items-center justify-center p-1 group-hover:border-brand-gold transition duration-300">
+                    <div class="w-full h-full rounded-full bg-brand-sage/10 flex items-center justify-center text-brand-sage font-bold text-lg font-serif">
+                        B
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-lg font-bold font-serif tracking-wider text-white group-hover:text-brand-sage transition">BELISSES</span>
+                    <span class="text-[9px] uppercase tracking-[0.25em] text-brand-gold font-semibold">Eventos</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#sobre" class="hover:text-brand-sage transition">Sobre</a>
+                <a href="#servicos" class="hover:text-brand-sage transition">Serviços</a>
+                <a href="#galeria" class="hover:text-brand-sage transition">Portfólio</a>
+                <a href="#planeador" class="hover:text-brand-gold transition">Planeador Inteligente</a>
+                <a href="#processo" class="hover:text-brand-sage transition">Como Funciona</a>
+            </nav>
+
+            <a href="#planeador" class="hidden sm:inline-flex bg-gradient-to-r from-brand-gold to-brand-goldHover text-brand-dark font-bold text-xs uppercase tracking-wider px-5 py-3 rounded-full hover:brightness-110 transition shadow-lg glow-gold">
+                Solicitar Cotação
+            </a>
+
+            <button id="mobile-menu-btn" class="md:hidden text-white text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-brand-border px-6 py-6 space-y-4">
+            <a href="#sobre" class="block text-slate-300 hover:text-brand-sage text-sm font-medium">Sobre Nós</a>
+            <a href="#servicos" class="block text-slate-300 hover:text-brand-sage text-sm font-medium">Serviços</a>
+            <a href="#galeria" class="block text-slate-300 hover:text-brand-sage text-sm font-medium">Portfólio</a>
+            <a href="#planeador" class="block text-brand-gold font-bold text-sm">Planeador Inteligente</a>
+            <a href="#contacto" class="block text-slate-300 hover:text-brand-sage text-sm font-medium">Contacto Directo</a>
+            <a href="#planeador" class="block w-full text-center bg-brand-gold text-brand-dark font-bold text-xs uppercase py-3 rounded-xl mt-4">
+                Solicitar Cotação
+            </a>
+        </div>
+    </header>
+
+    <section class="relative bg-brand-dark py-20 md:py-32 overflow-hidden bg-grid">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-dark/40 via-brand-dark/80 to-brand-dark z-10"></div>
+        
+        <div class="absolute top-1/4 left-10 w-96 h-96 bg-brand-sage/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-card border border-brand-sage/30 text-brand-sage text-xs font-semibold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-brand-sage animate-pulse"></span>
+                        Eventos Corporativos & Casamentos • Maputo
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl font-serif font-bold text-white leading-tight">
+                        Criamos <span class="gradient-text">experiências memoráveis</span> com design exclusivo.
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Cada projeto é pensado com sensibilidade estética, excelência na execução e profundo respeito à identidade de cada cliente.
+                    </p>
+
+                    <div class="pt-4 flex flex-wrap gap-4 justify-center lg:justify-start">
+                        <a href="#planeador" class="bg-gradient-to-r from-brand-gold to-brand-goldHover text-brand-dark font-bold text-sm px-8 py-4 rounded-full hover:brightness-110 transition shadow-xl glow-gold flex items-center gap-2">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i> Solicitar Cotação
+                        </a>
+                        <a href="#servicos" class="bg-brand-card border border-brand-border text-white font-semibold text-sm px-8 py-4 rounded-full hover:border-brand-sage hover:text-brand-sage transition flex items-center gap-2">
+                            Conhecer Nossos Serviços
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md rounded-2xl overflow-hidden border border-brand-border/80 shadow-2xl glow-sage group">
+                        <img src="img/1lg.jpeg" alt="Belisses Eventos" class="w-full h-[450px] object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-brand-card/80 backdrop-blur-md border border-brand-border">
+                            <p class="text-xs text-brand-gold font-bold uppercase tracking-wider">Planeamento & Assessoria</p>
+                            <p class="text-sm font-semibold text-white mt-1">Design exclusivo e execução impecável para casamentos e eventos corporativos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-20 bg-brand-card/50 border-y border-brand-border relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=800" alt="Decoração Belisses" class="rounded-2xl border border-brand-border object-cover h-64 w-full">
+                        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&q=80&w=800" alt="Evento Belisses" class="rounded-2xl border border-brand-border object-cover h-64 w-full mt-8">
+                    </div>
+                    <div class="absolute -bottom-6 -right-2 sm:right-6 bg-brand-dark border border-brand-sage/40 p-4 rounded-2xl shadow-xl max-w-xs">
+                        <div class="flex items-center gap-3">
+                            <div class="text-brand-sage text-2xl"><i class="fa-solid fa-gem"></i></div>
+                            <div>
+                                <p class="text-white font-bold text-sm">Sensibilidade Estética</p>
+                                <p class="text-brand-textMuted text-xs">Atenção personalizada em cada detalhe.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <span class="text-brand-sage font-bold text-xs uppercase tracking-widest">Sobre a Belisses Eventos</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white">
+                        Planeamento, Assessoria & <span class="text-brand-gold">Design Exclusivo.</span>
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        A <b>Belisses</b> é uma empresa Moçambicana especializada em assessoria e decoração de eventos. Criamos experiências memoráveis para casamentos, eventos corporativos e celebrações íntimas em Maputo.
+                    </p>
+                    <p class="text-slate-400 leading-relaxed text-sm">
+                        Cada projeto é desenvolvido com alto rigor visual, sensibilidade estética, excelência na execução e profundo respeito à identidade e desejo de cada cliente.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 rounded-xl bg-brand-dark/80 border border-brand-border">
+                            <p class="text-brand-gold text-xl font-bold font-serif">Exclusividade</p>
+                            <p class="text-xs text-brand-textMuted mt-1">Design & Conceito Único</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-brand-dark/80 border border-brand-border">
+                            <p class="text-brand-sage text-xl font-bold font-serif">Maputo</p>
+                            <p class="text-xs text-brand-textMuted mt-1">Localização & Atuação</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-brand-gold font-bold text-xs uppercase tracking-widest">O Que Fazemos</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white">Serviços Especializados para o Seu Evento</h2>
+                <p class="text-slate-400 text-sm">Soluções integradas de planeamento, assessoria e decoração de alto padrão.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-brand-card p-6 rounded-2xl border border-brand-border hover:border-brand-sage/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-sage/10 text-brand-sage flex items-center justify-center text-xl mb-4 group-hover:bg-brand-sage group-hover:text-brand-dark transition duration-300">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Assessoria & Planeamento</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Gestão estratégica, coordenação de fornecedores e cronograma completo para a tranquilidade total do cliente.</p>
+                </div>
+
+                <div class="bg-brand-card p-6 rounded-2xl border border-brand-border hover:border-brand-gold/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center text-xl mb-4 group-hover:bg-brand-gold group-hover:text-brand-dark transition duration-300">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Design Exclusivo de Decoração</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Desenvolvimento conceitual de ambientes, escolha de arranjos florais, iluminação e cenografia sofisticada.</p>
+                </div>
+
+                <div class="bg-brand-card p-6 rounded-2xl border border-brand-border hover:border-brand-sage/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-sage/10 text-brand-sage flex items-center justify-center text-xl mb-4 group-hover:bg-brand-sage group-hover:text-brand-dark transition duration-300">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Eventos Corporativos</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Conferências, lançamentos de marcas e jantares de gala organizados com máximo rigor e elegância empresarial.</p>
+                </div>
+
+                <div class="bg-brand-card p-6 rounded-2xl border border-brand-border hover:border-brand-gold/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center text-xl mb-4 group-hover:bg-brand-gold group-hover:text-brand-dark transition duration-300">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Organização de Casamentos</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Acompanhamento do início ao fim para tornar a celebração do casamento num momento memorável e sem falhas.</p>
+                </div>
+
+                <div class="bg-brand-card p-6 rounded-2xl border border-brand-border hover:border-brand-sage/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-sage/10 text-brand-sage flex items-center justify-center text-xl mb-4 group-hover:bg-brand-sage group-hover:text-brand-dark transition duration-300">
+                        <i class="fa-solid fa-glass-cheers"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Celebrações Íntimas</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Aniversários e festas privadas personalizadas, focadas nos pequenos detalhes e no conforto dos convidados.</p>
+                </div>
+
+                <div class="bg-brand-card p-6 rounded-2xl border border-brand-border hover:border-brand-gold/60 transition duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center text-xl mb-4 group-hover:bg-brand-gold group-hover:text-brand-dark transition duration-300">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Protocolo & Coordenação</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Recepção, acompanhamento de convidados e coordenação presencial rigorosa ao longo de todo o evento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-20 bg-brand-card/40 border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-brand-sage font-bold text-xs uppercase tracking-widest">Inspiração Real</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white mt-1">Galeria de Eventos</h2>
+                </div>
+                
+                <div class="flex flex-wrap gap-2 text-xs font-semibold">
+                    <button class="gallery-filter-btn active px-4 py-2 rounded-full bg-brand-sage text-brand-dark" data-filter="all">Todos</button>
+                    <button class="gallery-filter-btn px-4 py-2 rounded-full bg-brand-dark text-slate-300 border border-brand-border hover:border-brand-sage" data-filter="casamentos">Casamentos</button>
+                    <button class="gallery-filter-btn px-4 py-2 rounded-full bg-brand-dark text-slate-300 border border-brand-border hover:border-brand-sage" data-filter="corporativo">Corporativo</button>
+                    <button class="gallery-filter-btn px-4 py-2 rounded-full bg-brand-dark text-slate-300 border border-brand-border hover:border-brand-sage" data-filter="decoracao">Decoração</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+                <div class="gallery-item casamentos bg-brand-card rounded-2xl overflow-hidden border border-brand-border group cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=800', 'Casamento em Maputo')">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=800" alt="Casamento" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <i class="fa-solid fa-magnifying-glass-plus text-brand-sage text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] uppercase font-bold text-brand-gold">Casamentos</span>
+                        <h4 class="text-sm font-bold text-white mt-0.5">Cerimónia Exclusiva com Design Sofisticado</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item corporativo bg-brand-card rounded-2xl overflow-hidden border border-brand-border group cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=800', 'Alice Conecta - Evento Corporativo')">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=800" alt="Evento Corporativo" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <i class="fa-solid fa-magnifying-glass-plus text-brand-sage text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] uppercase font-bold text-brand-sage">Corporativo</span>
+                        <h4 class="text-sm font-bold text-white mt-0.5">Conferências & Ambientes Personalizados</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item decoracao bg-brand-card rounded-2xl overflow-hidden border border-brand-border group cursor-pointer" onclick="openLightbox('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&q=80&w=800', 'Decoração de Mesas Belisses')">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&q=80&w=800" alt="Decoração" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <i class="fa-solid fa-magnifying-glass-plus text-brand-sage text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <span class="text-[10px] uppercase font-bold text-brand-gold">Decoração</span>
+                        <h4 class="text-sm font-bold text-white mt-0.5">Arranjos Florais e Ambientes Elegantes</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="relative max-w-4xl w-full bg-brand-card rounded-2xl overflow-hidden border border-brand-border">
+            <button onclick="closeLightbox()" class="absolute top-4 right-4 text-white hover:text-brand-sage text-2xl font-bold z-10">&times;</button>
+            <img id="lightbox-img" src="" class="w-full max-h-[70vh] object-cover">
+            <div class="p-4 bg-brand-card">
+                <p id="lightbox-caption" class="text-sm font-bold text-white text-center"></p>
+            </div>
+        </div>
+    </div>
+
+    <section id="planeador" class="py-20 bg-brand-dark relative bg-grid">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 space-y-3">
+                <span class="bg-brand-gold/10 text-brand-gold border border-brand-gold/30 text-xs font-bold px-3 py-1 rounded-full inline-block">Ferramenta Interativa</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white">Planeie o Seu Evento</h2>
+                <p class="text-slate-400 text-sm">Preencha os dados abaixo para gerar uma estimativa e enviar diretamente à equipa da Belisses Eventos por WhatsApp.</p>
+            </div>
+
+            <div class="bg-brand-card rounded-3xl p-6 sm:p-10 border border-brand-border shadow-2xl glow-sage">
+                <form id="planner-form" class="space-y-6">
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Tipo de Evento *</label>
+                            <select id="p-tipo" required class="w-full bg-brand-dark border border-brand-border rounded-xl p-3.5 text-sm text-white focus:border-brand-sage focus:outline-none">
+                                <option value="Casamento">Casamento</option>
+                                <option value="Evento Corporativo">Evento Corporativo</option>
+                                <option value="Celebração Íntima">Celebração Íntima</option>
+                                <option value="Aniversário">Aniversário</option>
+                                <option value="Conferência / Lançamento">Conferência / Lançamento</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Data Pretendida *</label>
+                            <input type="date" id="p-data" required class="w-full bg-brand-dark border border-brand-border rounded-xl p-3.5 text-sm text-white focus:border-brand-sage focus:outline-none">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Nº Aprox. de Convidados *</label>
+                            <input type="number" id="p-convidados" placeholder="Ex: 150" required class="w-full bg-brand-dark border border-brand-border rounded-xl p-3.5 text-sm text-white focus:border-brand-sage focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Local do Evento *</label>
+                            <input type="text" id="p-local" placeholder="Ex: Maputo, Matola, Costa do Sol" required class="w-full bg-brand-dark border border-brand-border rounded-xl p-3.5 text-sm text-white focus:border-brand-sage focus:outline-none">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-3">Serviços Desejados</label>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs">
+                            <label class="flex items-center gap-2 p-3 bg-brand-dark border border-brand-border rounded-xl cursor-pointer hover:border-brand-sage transition">
+                                <input type="checkbox" name="p-servico" value="Assessoria & Planeamento" class="accent-brand-sage">
+                                <span>Assessoria</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-3 bg-brand-dark border border-brand-border rounded-xl cursor-pointer hover:border-brand-sage transition">
+                                <input type="checkbox" name="p-servico" value="Design & Decoração" class="accent-brand-sage">
+                                <span>Decoração Exclusiva</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-3 bg-brand-dark border border-brand-border rounded-xl cursor-pointer hover:border-brand-sage transition">
+                                <input type="checkbox" name="p-servico" value="Protocolo & Coordenação" class="accent-brand-sage">
+                                <span>Protocolo</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-3 bg-brand-dark border border-brand-border rounded-xl cursor-pointer hover:border-brand-sage transition">
+                                <input type="checkbox" name="p-servico" value="Gestão de Convidados" class="accent-brand-sage">
+                                <span>Gestão de Convidados</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-3 bg-brand-dark border border-brand-border rounded-xl cursor-pointer hover:border-brand-sage transition">
+                                <input type="checkbox" name="p-servico" value="Organização do Bar" class="accent-brand-sage">
+                                <span>Gestão de Bar</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-3 bg-brand-dark border border-brand-border rounded-xl cursor-pointer hover:border-brand-sage transition">
+                                <input type="checkbox" name="p-servico" value="Serviço Completo (Chave na Mão)" class="accent-brand-sage">
+                                <span>Serviço Completo</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Orçamento Estimado</label>
+                        <select id="p-orcamento" class="w-full bg-brand-dark border border-brand-border rounded-xl p-3.5 text-sm text-white focus:border-brand-sage focus:outline-none">
+                            <option value="Até 100.000 MZN">Até 100.000 MZN</option>
+                            <option value="100.000 – 250.000 MZN">100.000 – 250.000 MZN</option>
+                            <option value="250.000 – 500.000 MZN">250.000 – 500.000 MZN</option>
+                            <option value="Mais de 500.000 MZN">Mais de 500.000 MZN</option>
+                        </select>
+                    </div>
+
+                    <button type="button" onclick="calcularEResumir()" class="w-full bg-gradient-to-r from-brand-sage to-emerald-600 text-brand-dark font-bold text-sm py-4 rounded-xl hover:brightness-110 transition shadow-lg">
+                        Gerar Resumo da Cotação
+                    </button>
+                </form>
+
+                <div id="planner-summary" class="hidden mt-8 pt-8 border-t border-brand-border space-y-4">
+                    <div class="p-4 bg-brand-dark rounded-2xl border border-brand-gold/40 space-y-2 text-xs">
+                        <p class="text-brand-gold font-bold uppercase tracking-wider">Resumo da Sua Solicitação:</p>
+                        <div id="summary-content" class="text-slate-300 space-y-1"></div>
+                        <p class="text-[10px] text-brand-textMuted italic pt-2 border-t border-brand-border">
+                            * Estimativa inicial — a proposta final será apresentada pela equipa após reunião conceitual.
+                        </p>
+                    </div>
+
+                    <button onclick="enviarPlannerWhatsApp()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm py-4 rounded-xl transition flex items-center justify-center gap-2 shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Enviar Solicitação pelo WhatsApp (+258 85 300 0320)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 bg-brand-card/30 border-t border-brand-border">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-serif font-bold text-white">Solicite a Sua Cotação</h2>
+                <p class="text-slate-400 text-sm mt-2">Envie uma mensagem direta para a nossa equipa.</p>
+            </div>
+
+            <form id="contact-form" onsubmit="enviarContactoSimples(event)" class="bg-brand-card p-8 rounded-2xl border border-brand-border space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <input type="text" id="c-nome" placeholder="Seu Nome *" required class="bg-brand-dark border border-brand-border rounded-xl p-3 text-sm text-white focus:outline-none focus:border-brand-gold">
+                    <input type="tel" id="c-telefone" placeholder="Telefone / WhatsApp *" required class="bg-brand-dark border border-brand-border rounded-xl p-3 text-sm text-white focus:outline-none focus:border-brand-gold">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <input type="text" id="c-tipo" placeholder="Tipo de Evento (Ex: Casamento)" required class="bg-brand-dark border border-brand-border rounded-xl p-3 text-sm text-white focus:outline-none focus:border-brand-gold">
+                    <input type="text" id="c-data" placeholder="Data Pretendida" class="bg-brand-dark border border-brand-border rounded-xl p-3 text-sm text-white focus:outline-none focus:border-brand-gold">
+                </div>
+                <textarea id="c-obs" rows="3" placeholder="Descrição ou detalhes da sua visão para o evento" class="w-full bg-brand-dark border border-brand-border rounded-xl p-3 text-sm text-white focus:outline-none focus:border-brand-gold"></textarea>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <button type="submit" class="flex-1 bg-brand-gold hover:bg-brand-goldHover text-brand-dark font-bold text-xs uppercase py-3.5 rounded-xl transition">
+                        Enviar Mensagem
+                    </button>
+                    <a href="https://wa.me/258853000320" target="_blank" class="flex items-center justify-center gap-2 bg-brand-dark border border-brand-border hover:border-brand-sage text-white font-semibold text-xs py-3.5 px-6 rounded-xl transition">
+                        <i class="fa-brands fa-whatsapp text-brand-sage"></i> Falar Diretamente no WhatsApp
+                    </a>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-dark border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-white">Por Que Escolher a Belisses Eventos?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-brand-card border border-brand-border text-center space-y-3">
+                    <div class="text-brand-sage text-2xl"><i class="fa-solid fa-palette"></i></div>
+                    <h3 class="font-bold text-white text-base">Design Exclusivo</h3>
+                    <p class="text-slate-400 text-xs">Conceito estético único adaptado à visão do cliente.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-brand-card border border-brand-border text-center space-y-3">
+                    <div class="text-brand-gold text-2xl"><i class="fa-solid fa-gem"></i></div>
+                    <h3 class="font-bold text-white text-base">Sensibilidade & Elegância</h3>
+                    <p class="text-slate-400 text-xs">Atenção absoluta aos detalhes e sofisticação decorativa.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-brand-card border border-brand-border text-center space-y-3">
+                    <div class="text-brand-sage text-2xl"><i class="fa-solid fa-list-check"></i></div>
+                    <h3 class="font-bold text-white text-base">Execução Impecável</h3>
+                    <p class="text-slate-400 text-xs">Gestão minuciosa do cronograma, equipas e parceiros.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-brand-card border border-brand-border text-center space-y-3">
+                    <div class="text-brand-gold text-2xl"><i class="fa-solid fa-handshake"></i></div>
+                    <h3 class="font-bold text-white text-base">Atendimento Dedicado</h3>
+                    <p class="text-slate-400 text-xs">Acompanhamento próximo e personalizado durante todo o processo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="processo" class="py-20 bg-brand-card/50 border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-sage font-bold text-xs uppercase tracking-widest">Passo a Passo</span>
+                <h2 class="text-3xl font-serif font-bold text-white mt-1">Como Trabalhamos</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
+                <div class="p-6 rounded-2xl bg-brand-dark border border-brand-border relative">
+                    <span class="text-3xl font-serif font-bold text-brand-sage/40">01</span>
+                    <h3 class="font-bold text-white text-base mt-2">Consulta Inicial</h3>
+                    <p class="text-slate-400 text-xs mt-1">Partilhe o seu projeto e expresse as suas preferências por WhatsApp ou reunião.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-brand-dark border border-brand-border relative">
+                    <span class="text-3xl font-serif font-bold text-brand-gold/40">02</span>
+                    <h3 class="font-bold text-white text-base mt-2">Conceito & Cotação</h3>
+                    <p class="text-slate-400 text-xs mt-1">Desenhamos a proposta estética, moodboard e plano orçamental.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-brand-dark border border-brand-border relative">
+                    <span class="text-3xl font-serif font-bold text-brand-sage/40">03</span>
+                    <h3 class="font-bold text-white text-base mt-2">Execução & Coordenação</h3>
+                    <p class="text-slate-400 text-xs mt-1">Montagem decorativa e protocolo presencial no dia do evento.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-brand-dark border border-brand-border relative">
+                    <span class="text-3xl font-serif font-bold text-brand-gold/40">04</span>
+                    <h3 class="font-bold text-white text-base mt-2">Uma Experiência Memorável</h3>
+                    <p class="text-slate-400 text-xs mt-1">Aproveite a sua celebração com a certeza de que tudo está sob controlo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gradient-to-b from-brand-dark to-brand-card relative overflow-hidden border-t border-brand-border">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-6 relative z-10">
+            <h2 class="text-3xl sm:text-5xl font-serif font-bold text-white">Pronto para criar uma experiência inesquecível?</h2>
+            <p class="text-slate-300 text-base max-w-xl mx-auto">Entre em contacto com a Belisses Eventos e solicite a sua cotação personalizada.</p>
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a href="#planeador" class="bg-brand-gold text-brand-dark font-bold text-sm px-8 py-4 rounded-full hover:bg-brand-goldHover transition glow-gold">
+                    Solicitar Cotação
+                </a>
+                <a href="https://wa.me/258853000320" target="_blank" class="bg-brand-dark border border-brand-border hover:border-brand-sage text-white font-semibold text-sm px-8 py-4 rounded-full transition flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-brand-sage"></i> Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-slate-400 text-xs py-12 border-t border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-3">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-brand-sage/20 text-brand-sage flex items-center justify-center font-serif font-bold">B</div>
+                    <span class="text-base font-serif font-bold text-white">Belisses Eventos</span>
+                </div>
+                <p class="text-slate-500 leading-relaxed">Empresa Moçambicana especializada em assessoria, decoração e organização de eventos corporativos, casamentos e celebrações íntimas.</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="text-white font-bold mb-2">Contactos Directos</p>
+                <p><i class="fa-solid fa-location-dot text-brand-sage me-2"></i>Avenida Ahmed Sekou Touré, N. 2139 (2130 R/C), Maputo</p>
+                <p><i class="fa-brands fa-whatsapp text-brand-sage me-2"></i>+258 85 300 0320</p>
+                <p><i class="fa-regular fa-envelope text-brand-gold me-2"></i>mpaz@belisses.co.mz</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="text-white font-bold mb-2">Redes Sociais</p>
+                <a href="https://instagram.com/belisses_eventos" target="_blank" class="block text-slate-400 hover:text-brand-gold transition">
+                    <i class="fa-brands fa-instagram text-base me-2"></i>@belisses_eventos
+                </a>
+                <a href="https://wa.me/258853000320" target="_blank" class="block text-slate-400 hover:text-brand-sage transition">
+                    <i class="fa-brands fa-whatsapp text-base me-2"></i>WhatsApp Business
+                </a>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-6 border-t border-brand-border/60 text-center text-slate-600">
+            <p>&copy; 2026 Belisses Eventos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/258853000320" target="_blank" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-emerald-500 text-white rounded-full flex items-center justify-center text-2xl shadow-2xl hover:scale-110 transition duration-300">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        const WHATSAPP_NUMBER = "258853000320";
+        let ultimoResumoWhatsApp = "";
+
+        // Menu Mobile Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Lightbox Galeria
+        function openLightbox(imgUrl, caption) {
+            document.getElementById('lightbox-img').src = imgUrl;
+            document.getElementById('lightbox-caption').textContent = caption;
+            document.getElementById('lightbox').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.add('hidden');
+        }
+
+        // Filtro de Galeria
+        document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.gallery-filter-btn').forEach(b => {
+                    b.classList.remove('bg-brand-sage', 'text-brand-dark');
+                    b.classList.add('bg-brand-dark', 'text-slate-300');
+                });
+                btn.classList.add('bg-brand-sage', 'text-brand-dark');
+                btn.classList.remove('bg-brand-dark', 'text-slate-300');
+
+                const filter = btn.dataset.filter;
+                document.querySelectorAll('.gallery-item').forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Lógica do Planeador Inteligente
+        function calcularEResumir() {
+            const tipo = document.getElementById('p-tipo').value;
+            const data = document.getElementById('p-data').value;
+            const convidados = document.getElementById('p-convidados').value;
+            const local = document.getElementById('p-local').value;
+            const orcamento = document.getElementById('p-orcamento').value;
+
+            if(!data || !convidados || !local) {
+                alert("Por favor, preencha a data, o número de convidados e o local do evento.");
+                return;
+            }
+
+            const servicosSelecionados = [];
+            document.querySelectorAll('input[name="p-servico"]:checked').forEach(cb => {
+                servicosSelecionados.push(cb.value);
+            });
+
+            const servicosTexto = servicosSelecionados.length > 0 ? servicosSelecionados.join(", ") : "Nenhum específico selecionado";
+
+            const summaryHTML = `
+                <p>• <b>Tipo de Evento:</b> ${tipo}</p>
+                <p>• <b>Data Pretendida:</b> ${data}</p>
+                <p>• <b>Nº de Convidados:</b> ${convidados} pessoas</p>
+                <p>• <b>Local:</b> ${local}</p>
+                <p>• <b>Serviços Solicitados:</b> ${servicosTexto}</p>
+                <p>• <b>Orçamento Estimado:</b> ${orcamento}</p>
+            `;
+
+            document.getElementById('summary-content').innerHTML = summaryHTML;
+            document.getElementById('planner-summary').classList.remove('hidden');
+
+            ultimoResumoWhatsApp = `✨ *SOLICITAÇÃO DE COTAÇÃO - BELISSES EVENTOS*\n\n` +
+                `• *Tipo de Evento:* ${tipo}\n` +
+                `• *Data:* ${data}\n` +
+                `• *Convidados:* ${convidados} pessoas\n` +
+                `• *Local:* ${local}\n` +
+                `• *Serviços Pretendidos:* ${servicosTexto}\n` +
+                `• *Orçamento Estimado:* ${orcamento}\n\n` +
+                `📌 *Nota:* Aguardo confirmação e proposta detalhada da Belisses Eventos.`;
+        }
+
+        function enviarPlannerWhatsApp() {
+            if(!ultimoResumoWhatsApp) return;
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(ultimoResumoWhatsApp)}`, '_blank');
+        }
+
+        // Formulário de Contacto Simples
+        function enviarContactoSimples(e) {
+            e.preventDefault();
+            const nome = document.getElementById('c-nome').value;
+            const tel = document.getElementById('c-telefone').value;
+            const tipo = document.getElementById('c-tipo').value;
+            const data = document.getElementById('c-data').value || 'A definir';
+            const obs = document.getElementById('c-obs').value || 'Sem observações';
+
+            const msg = `👋 *NOVA MENSAGEM DO SITE - BELISSES EVENTOS*\n\n` +
+                `• *Nome:* ${nome}\n` +
+                `• *Contacto:* ${tel}\n` +
+                `• *Evento:* ${tipo}\n` +
+                `• *Data Pretendida:* ${data}\n` +
+                `• *Observações:* ${obs}`;
+
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
